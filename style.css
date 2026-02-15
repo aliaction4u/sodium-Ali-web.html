@@ -1,0 +1,36 @@
+body {
+    background: linear-gradient(to right, #dff9fb, #c7ecee);
+    font-family: Arial;
+    text-align: center;
+}
+
+.login-box {
+    margin-top: 100px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 10px;
+    width: 220px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: cyan;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #00cec9;
+}
+
+h2 {
+    color: cyan;
+}
+
+.images img {
+    margin: 10px;
+    border-radius: 10px;
+}
